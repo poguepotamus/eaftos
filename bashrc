@@ -48,3 +48,9 @@ export WORKON_HOME=~/.penv
     # Checking if the rc file exists, then execute it
     [ -f "$rcDir/$head" ] && . "$rcDir/$head"
   done
+
+# Less will show color/escape chars instead of raw escape chars
+export LESS='-R'
+
+# Adding custom terminal colors
+eval `dircolors ~/.dircolors`
