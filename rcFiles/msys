@@ -1,6 +1,9 @@
 #!/bin/bash
 
 alias man='tldr'
+# Alias to change timezone on working computers
+alias tzutc='tzutil //s UTC'
+alias tzcst='tzutil //s "Central Standard Time"'
 
 # PS1 - We only customize this when we are running linux
 # Wrapping things in escaped square brackets will not count towards the total line character count, this we do this for most color codes
