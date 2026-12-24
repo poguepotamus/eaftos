@@ -1,5 +1,11 @@
 #!/usr/bin/env bash
 # Export or import user settings, keybindings, snippets and extensions for VS Code or VSCodium
+
+if [[ ${BASH_SOURCE[0]} != "$0" ]]; then
+    echo "Run with: bash ${BASH_SOURCE[0]:-script.sh} <import|export>" >&2
+    return 1
+fi
+
 set -euo pipefail
 
 usage() { echo "Usage: $0 <import|export|i|e> [--codium]" >&2; exit 1; }
